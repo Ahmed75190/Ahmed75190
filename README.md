@@ -27,7 +27,7 @@
 
 I'm building **PhoneKB**: an Arabic-first Android keyboard that types on your Windows PC over the same Wi-Fi.
 
-I'm not a developer with years of experience, and I won't pretend to be. What I do is take a clear idea, build it step by step, and test it on a real device before calling it done.
+What I do is take a clear idea, break it into small steps, build each one, and test it on a real device before calling it done.
 
 - Code: [Ahmed75190/phonekb](https://github.com/Ahmed75190/phonekb)
 - Download (APK + Windows receiver): [latest release](https://github.com/Ahmed75190/phonekb/releases/latest)
