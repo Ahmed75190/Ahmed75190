@@ -11,8 +11,8 @@ I take an idea, break it into small steps, build one step at a time, and test it
 - Code: [Ahmed75190/phonekb](https://github.com/Ahmed75190/phonekb)
 - Download (APK + Windows receiver): [latest release](https://github.com/Ahmed75190/phonekb/releases/latest)
 
-| <img src="https://raw.githubusercontent.com/Ahmed75190/phonekb/main/docs/screenshots/01-arabic-layout.png" width="180"> | <img src="https://raw.githubusercontent.com/Ahmed75190/phonekb/main/docs/screenshots/02-english-pc-mode.png" width="180"> | <img src="https://raw.githubusercontent.com/Ahmed75190/phonekb/main/docs/screenshots/05-settings.png" width="180"> |
-|:--:|:--:|:--:|
-| Arabic layout | English mode with the PC cursor | Settings |
+| <img src="https://raw.githubusercontent.com/Ahmed75190/phonekb/main/docs/screenshots/01-arabic-layout.png" width="160"> | <img src="https://raw.githubusercontent.com/Ahmed75190/phonekb/main/docs/screenshots/02-english-pc-mode.png" width="512"> |
+|:--:|:--:|
+| Arabic layout | English mode with the PC cursor |
 
 The PC side is new and still being tested, on Windows 10 and 11 (64-bit) only. The known limits are in the project README.
